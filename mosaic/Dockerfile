@@ -1,4 +1,4 @@
-FROM ghcr.io/nathanmolson/odm:550c997a3de7982c360f94a4213afa18c8659db4
+FROM ghcr.io/nathanmolson/odm:f4959125c82aaa9e92c149022f96079595258843
 
 WORKDIR /code
 COPY mosaic/requirements.txt ./
