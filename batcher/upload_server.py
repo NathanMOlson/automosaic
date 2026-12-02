@@ -36,7 +36,6 @@ def hello():
 
 @app.route("/keepalive")
 def keepalive():
-    print("keepalive")
     time.sleep(2)
     return ""
 
